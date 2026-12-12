@@ -67,3 +67,8 @@ public export surface as the compatibility boundary.
   behaviour (engine, API or app).
 - **Tests fail after a plan/URL change** — update the plans/URL tests and any
   consumer fixtures that depend on the published values.
+
+## Contributing and license
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and pull-request rules. This
+package is MIT licensed; see [LICENSE](LICENSE).
